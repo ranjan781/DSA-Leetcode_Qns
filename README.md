@@ -294,6 +294,7 @@ Every time I solve a new LeetCode problem:
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3794-reverse-string-prefix](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3794-reverse-string-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
@@ -424,6 +425,7 @@ Every time I solve a new LeetCode problem:
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3794-reverse-string-prefix](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3794-reverse-string-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
 | ------- |
