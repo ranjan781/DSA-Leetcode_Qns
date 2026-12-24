@@ -261,6 +261,7 @@ Every time I solve a new LeetCode problem:
 | [0214-shortest-palindrome](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/0214-shortest-palindrome) |
 | [0242-valid-anagram](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/0242-valid-anagram) |
 | [0316-remove-duplicate-letters](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/0316-remove-duplicate-letters) |
+| [0345-reverse-vowels-of-a-string](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/0389-find-the-difference) |
 | [0402-remove-k-digits](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/0402-remove-k-digits) |
@@ -414,6 +415,7 @@ Every time I solve a new LeetCode problem:
 | [0202-happy-number](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/0287-find-the-duplicate-number) |
+| [0345-reverse-vowels-of-a-string](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/0345-reverse-vowels-of-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/0567-permutation-in-string) |
