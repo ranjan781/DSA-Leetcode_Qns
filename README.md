@@ -23,8 +23,8 @@
 <!-- AUTO_STATS_START -->
 | Metric | Value |
 |---|---:|
-| Total Solved | **270** |
-| 🟢 Easy | **167** |
+| Total Solved | **271** |
+| 🟢 Easy | **168** |
 | 🟡 Medium | **96** |
 | 🔴 Hard | **7** |
 
@@ -37,15 +37,15 @@
 <!-- AUTO_PROGRESS_START -->
 ### 🟢 Easy
 
-████████████░░░░░░░░ 167/270
+████████████░░░░░░░░ 168/271
 
 ### 🟡 Medium
 
-███████░░░░░░░░░░░░░ 96/270
+███████░░░░░░░░░░░░░ 96/271
 
 ### 🔴 Hard
 
-█░░░░░░░░░░░░░░░░░░░ 7/270
+█░░░░░░░░░░░░░░░░░░░ 7/271
 
 <!-- AUTO_PROGRESS_END -->
 
@@ -99,9 +99,9 @@ Loading...
 <!-- AUTO_LANG_START -->
 | Language | Solutions |
 |---|---:|
-| C++ | 241 |
+| C++ | 243 |
 | Unknown | 16 |
-| Java | 10 |
+| Java | 9 |
 | Postgresql | 2 |
 | Python | 1 |
 <!-- AUTO_LANG_END -->
@@ -111,7 +111,7 @@ Loading...
 # 📅 Last Updated
 
 <!-- AUTO_DATE_START -->
-24 December 2026 • 17:50
+25 December 2026 • 18:10
 <!-- AUTO_DATE_END -->
 
 ---
