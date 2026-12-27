@@ -242,6 +242,7 @@ Every time I solve a new LeetCode problem:
 | [3718-smallest-missing-multiple-of-k](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3895-count-digit-appearances](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3895-count-digit-appearances) |
@@ -358,6 +359,7 @@ Every time I solve a new LeetCode problem:
 | [3718-smallest-missing-multiple-of-k](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3842-toggle-light-bulbs) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Sorting
 |  |
@@ -404,6 +406,7 @@ Every time I solve a new LeetCode problem:
 | [3536-maximum-product-of-two-digits](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3536-maximum-product-of-two-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -738,6 +741,7 @@ Every time I solve a new LeetCode problem:
 | [3498-reverse-degree-of-a-string](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3701-compute-alternating-sum) |
 | [3813-vowel-consonant-score](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3813-vowel-consonant-score) |
+| [3842-toggle-light-bulbs](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
