@@ -301,6 +301,7 @@ Every time I solve a new LeetCode problem:
 | [3794-reverse-string-prefix](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3794-reverse-string-prefix) |
 | [3813-vowel-consonant-score](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3813-vowel-consonant-score) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -583,6 +584,7 @@ Every time I solve a new LeetCode problem:
 | [3871-count-commas-in-range-ii](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3895-count-digit-appearances) |
 ## Recursion
 |  |
@@ -736,6 +738,7 @@ Every time I solve a new LeetCode problem:
 | [3498-reverse-degree-of-a-string](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3701-compute-alternating-sum) |
 | [3813-vowel-consonant-score](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3813-vowel-consonant-score) |
+| [3894-traffic-signal-color](https://github.com/ranjan781/DSA-Leetcode_Qns/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
